@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Exemple de site vitrine pour une entreprise de nettoyage : activité, services, zone d’intervention, téléphone cliquable et demande de devis. Démonstration EVLE-Création.">
+  <title>Entreprise de nettoyage à Nevers — exemple de site | EVLE-Création</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <p class="bandeau-demo">
+    Exemple de site vitrine pour une entreprise de nettoyage, réalisé par EVLE-Création.
+    <a href="https://evle-dev.fr/">Retour au site EVLE-Création</a>
+  </p>
+
+  <header class="entete">
+    <div class="entete__inner">
+      <a class="marque" href="#contenu">
+        <span class="marque__nom">Entreprise de nettoyage</span>
+        <span class="marque__metier">Nettoyage · Nevers</span>
+      </a>
+      <a class="btn-appel" href="tel:+33746196409">
+        Appeler le 07 46 19 64 09
+      </a>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="hero" aria-labelledby="titre-principal">
+      <p class="hero__surtitre">Entreprise de nettoyage</p>
+      <h1 id="titre-principal">Nettoyage à Nevers, pour recevoir des appels</h1>
+      <p class="hero__texte">
+        Cette entreprise de nettoyage présente son activité, ses services et sa zone d’intervention.
+        Le visiteur lit ces informations, puis appelle ou demande un devis.
+      </p>
+      <dl class="hero__infos">
+        <div>
+          <dt>Activité</dt>
+          <dd>Nettoyage</dd>
+        </div>
+        <div>
+          <dt>Ville</dt>
+          <dd>Nevers</dd>
+        </div>
+        <div>
+          <dt>Zone d’intervention</dt>
+          <dd>Nevers et les communes voisines</dd>
+        </div>
+      </dl>
+      <div class="hero__actions">
+        <a class="btn-appel btn-appel--large" href="tel:+33746196409">Appeler maintenant</a>
+        <a class="btn-secondaire" href="#devis">Demander un devis</a>
+      </div>
+    </section>
+
+    <section class="section" id="activite" aria-labelledby="titre-activite">
+      <h2 id="titre-activite">L’activité</h2>
+      <p class="section__intro">
+        L’entreprise intervient pour le nettoyage, à Nevers et dans les communes voisines.
+        Aucune adresse de rue n’est publiée sur cet exemple.
+        Pour savoir si votre commune est dans la zone, appelez ou indiquez votre ville dans le formulaire.
+      </p>
+      <p class="resultat">Résultat : depuis la mise en ligne, le site lui a apporté des appels.</p>
+    </section>
+
+    <section class="section section--fond" id="services" aria-labelledby="titre-services">
+      <h2 id="titre-services">Services de nettoyage</h2>
+      <p class="section__intro">Voici les services présentés sur cet exemple de site.</p>
+      <ul class="cartes">
+        <li class="carte">
+          <h3>Nettoyage de logements</h3>
+          <p>Entretien d’un logement, après un premier échange téléphonique.</p>
+        </li>
+        <li class="carte">
+          <h3>Nettoyage de bureaux</h3>
+          <p>Entretien de bureaux ou de locaux professionnels, selon le besoin décrit.</p>
+        </li>
+        <li class="carte">
+          <h3>Nettoyage des parties communes</h3>
+          <p>Entretien des parties communes d’un immeuble, après demande de devis.</p>
+        </li>
+        <li class="carte">
+          <h3>Nettoyage des vitres</h3>
+          <p>Nettoyage des vitres, en complément ou en intervention dédiée.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" id="zone" aria-labelledby="titre-zone">
+      <h2 id="titre-zone">Zone d’intervention</h2>
+      <p>
+        L’entreprise intervient à Nevers et dans les communes voisines.
+        Aucune adresse de rue n’est publiée sur cet exemple.
+        Pour confirmer un déplacement, appelez ou indiquez votre ville dans le formulaire.
+      </p>
+      <ul class="liste-zone">
+        <li>Nevers</li>
+        <li>Communes voisines</li>
+        <li>Déplacement après appel ou demande de devis</li>
+      </ul>
+    </section>
+
+    <section class="section section--fond" id="devis" aria-labelledby="titre-devis">
+      <h2 id="titre-devis">Demande de devis</h2>
+      <p class="section__intro">
+        Décrivez le nettoyage souhaité. Vous pouvez aussi appeler directement le
+        <a href="tel:+33746196409">07 46 19 64 09</a>.
+      </p>
+
+      <form class="formulaire" id="formulaire-devis" novalidate>
+        <div class="champ">
+          <label for="nom">Nom</label>
+          <input id="nom" name="nom" type="text" autocomplete="name" required>
+          <p class="erreur" id="erreur-nom" hidden></p>
+        </div>
+        <div class="champ">
+          <label for="telephone">Téléphone</label>
+          <input id="telephone" name="telephone" type="tel" autocomplete="tel" required>
+          <p class="erreur" id="erreur-telephone" hidden></p>
+        </div>
+        <div class="champ">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <p class="erreur" id="erreur-email" hidden></p>
+        </div>
+        <div class="champ">
+          <label for="ville-client">Ville</label>
+          <input id="ville-client" name="ville" type="text" autocomplete="address-level2" required>
+          <p class="erreur" id="erreur-ville" hidden></p>
+        </div>
+        <div class="champ">
+          <label for="service">Service</label>
+          <select id="service" name="service" required>
+            <option value="">Choisir un service</option>
+            <option>Nettoyage de logements</option>
+            <option>Nettoyage de bureaux</option>
+            <option>Nettoyage des parties communes</option>
+            <option>Nettoyage des vitres</option>
+            <option>Autre demande</option>
+          </select>
+          <p class="erreur" id="erreur-service" hidden></p>
+        </div>
+        <div class="champ">
+          <label for="message">Votre demande</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <p class="erreur" id="erreur-message" hidden></p>
+        </div>
+        <button class="btn-appel btn-appel--large" type="submit">Envoyer la demande de devis</button>
+        <p class="formulaire__note">
+          Sur cet exemple, la demande part vers EVLE-Création, pour montrer le fonctionnement du formulaire.
+        </p>
+        <p class="succes" id="message-succes" hidden>
+          Votre demande a été envoyée. Vous pouvez aussi appeler le 07 46 19 64 09.
+        </p>
+        <p class="erreur" id="message-envoi" hidden></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <p><strong>EVLE-Création</strong> — site vitrine à partir de 500 €</p>
+    <p>Téléphone : <a href="tel:+33746196409">07 46 19 64 09</a></p>
+    <p>E-mail : <a href="mailto:williams@evle-dev.fr">williams@evle-dev.fr</a></p>
+    <p><a href="https://evle-dev.fr/">https://evle-dev.fr</a></p>
+    <p class="pied__mention">Exemple de démonstration. Aucun avis client n’est affiché.</p>
+  </footer>
+
+  <a class="appel-fixe" href="tel:+33746196409">Appeler le 07 46 19 64 09</a>
+
+  <script src="./script.js"></script>
+</body>
+</html>
