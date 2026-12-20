@@ -1,175 +1,268 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Exemple de site vitrine pour une entreprise de nettoyage : activité, services, zone d’intervention, téléphone cliquable et demande de devis. Démonstration EVLE-Création.">
-  <title>Entreprise de nettoyage à Nevers — exemple de site | EVLE-Création</title>
-  <link rel="stylesheet" href="./style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nettoyage - Services, zone d’intervention et devis</title>
+    <meta name="description" content="Site vitrine d’entreprise de nettoyage : services, zone d’intervention, téléphone cliquable et demande de devis.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip-link" href="#contenu">Aller au contenu</a>
-
-  <p class="bandeau-demo">
-    Exemple de site vitrine pour une entreprise de nettoyage, réalisé par EVLE-Création.
-    <a href="https://evle-dev.fr/">Retour au site EVLE-Création</a>
-  </p>
-
-  <header class="entete">
-    <div class="entete__inner">
-      <a class="marque" href="#contenu">
-        <span class="marque__nom">Entreprise de nettoyage</span>
-        <span class="marque__metier">Nettoyage · Nevers</span>
-      </a>
-      <a class="btn-appel" href="tel:+33746196409">
-        Appeler le 07 46 19 64 09
-      </a>
-    </div>
-  </header>
-
-  <main id="contenu">
-    <section class="hero" aria-labelledby="titre-principal">
-      <p class="hero__surtitre">Entreprise de nettoyage</p>
-      <h1 id="titre-principal">Nettoyage à Nevers, pour recevoir des appels</h1>
-      <p class="hero__texte">
-        Cette entreprise de nettoyage présente son activité, ses services et sa zone d’intervention.
-        Le visiteur lit ces informations, puis appelle ou demande un devis.
-      </p>
-      <dl class="hero__infos">
-        <div>
-          <dt>Activité</dt>
-          <dd>Nettoyage</dd>
-        </div>
-        <div>
-          <dt>Ville</dt>
-          <dd>Nevers</dd>
-        </div>
-        <div>
-          <dt>Zone d’intervention</dt>
-          <dd>Nevers et les communes voisines</dd>
-        </div>
-      </dl>
-      <div class="hero__actions">
-        <a class="btn-appel btn-appel--large" href="tel:+33746196409">Appeler maintenant</a>
-        <a class="btn-secondaire" href="#devis">Demander un devis</a>
-      </div>
-    </section>
-
-    <section class="section" id="activite" aria-labelledby="titre-activite">
-      <h2 id="titre-activite">L’activité</h2>
-      <p class="section__intro">
-        L’entreprise intervient pour le nettoyage, à Nevers et dans les communes voisines.
-        Aucune adresse de rue n’est publiée sur cet exemple.
-        Pour savoir si votre commune est dans la zone, appelez ou indiquez votre ville dans le formulaire.
-      </p>
-      <p class="resultat">Résultat : depuis la mise en ligne, le site lui a apporté des appels.</p>
-    </section>
-
-    <section class="section section--fond" id="services" aria-labelledby="titre-services">
-      <h2 id="titre-services">Services de nettoyage</h2>
-      <p class="section__intro">Voici les services présentés sur cet exemple de site.</p>
-      <ul class="cartes">
-        <li class="carte">
-          <h3>Nettoyage de logements</h3>
-          <p>Entretien d’un logement, après un premier échange téléphonique.</p>
-        </li>
-        <li class="carte">
-          <h3>Nettoyage de bureaux</h3>
-          <p>Entretien de bureaux ou de locaux professionnels, selon le besoin décrit.</p>
-        </li>
-        <li class="carte">
-          <h3>Nettoyage des parties communes</h3>
-          <p>Entretien des parties communes d’un immeuble, après demande de devis.</p>
-        </li>
-        <li class="carte">
-          <h3>Nettoyage des vitres</h3>
-          <p>Nettoyage des vitres, en complément ou en intervention dédiée.</p>
-        </li>
-      </ul>
-    </section>
-
-    <section class="section" id="zone" aria-labelledby="titre-zone">
-      <h2 id="titre-zone">Zone d’intervention</h2>
-      <p>
-        L’entreprise intervient à Nevers et dans les communes voisines.
-        Aucune adresse de rue n’est publiée sur cet exemple.
-        Pour confirmer un déplacement, appelez ou indiquez votre ville dans le formulaire.
-      </p>
-      <ul class="liste-zone">
-        <li>Nevers</li>
-        <li>Communes voisines</li>
-        <li>Déplacement après appel ou demande de devis</li>
-      </ul>
-    </section>
-
-    <section class="section section--fond" id="devis" aria-labelledby="titre-devis">
-      <h2 id="titre-devis">Demande de devis</h2>
-      <p class="section__intro">
-        Décrivez le nettoyage souhaité. Vous pouvez aussi appeler directement le
-        <a href="tel:+33746196409">07 46 19 64 09</a>.
-      </p>
-
-      <form class="formulaire" id="formulaire-devis" novalidate>
-        <div class="champ">
-          <label for="nom">Nom</label>
-          <input id="nom" name="nom" type="text" autocomplete="name" required>
-          <p class="erreur" id="erreur-nom" hidden></p>
-        </div>
-        <div class="champ">
-          <label for="telephone">Téléphone</label>
-          <input id="telephone" name="telephone" type="tel" autocomplete="tel" required>
-          <p class="erreur" id="erreur-telephone" hidden></p>
-        </div>
-        <div class="champ">
-          <label for="email">E-mail</label>
-          <input id="email" name="email" type="email" autocomplete="email" required>
-          <p class="erreur" id="erreur-email" hidden></p>
-        </div>
-        <div class="champ">
-          <label for="ville-client">Ville</label>
-          <input id="ville-client" name="ville" type="text" autocomplete="address-level2" required>
-          <p class="erreur" id="erreur-ville" hidden></p>
-        </div>
-        <div class="champ">
-          <label for="service">Service</label>
-          <select id="service" name="service" required>
-            <option value="">Choisir un service</option>
-            <option>Nettoyage de logements</option>
-            <option>Nettoyage de bureaux</option>
-            <option>Nettoyage des parties communes</option>
-            <option>Nettoyage des vitres</option>
-            <option>Autre demande</option>
-          </select>
-          <p class="erreur" id="erreur-service" hidden></p>
-        </div>
-        <div class="champ">
-          <label for="message">Votre demande</label>
-          <textarea id="message" name="message" rows="5" required></textarea>
-          <p class="erreur" id="erreur-message" hidden></p>
-        </div>
-        <button class="btn-appel btn-appel--large" type="submit">Envoyer la demande de devis</button>
-        <p class="formulaire__note">
-          Sur cet exemple, la demande part vers EVLE-Création, pour montrer le fonctionnement du formulaire.
-        </p>
-        <p class="succes" id="message-succes" hidden>
-          Votre demande a été envoyée. Vous pouvez aussi appeler le 07 46 19 64 09.
-        </p>
-        <p class="erreur" id="message-envoi" hidden></p>
-      </form>
-    </section>
-  </main>
-
-  <footer class="pied">
-    <p><strong>EVLE-Création</strong> — site vitrine à partir de 500 €</p>
-    <p>Mise en ligne après validation.</p>
-    <p>Téléphone : <a href="tel:+33746196409">07 46 19 64 09</a></p>
-    <p>E-mail : <a href="mailto:williams@evle-dev.fr">williams@evle-dev.fr</a></p>
-    <p><a href="https://evle-dev.fr/">https://evle-dev.fr</a></p>
-    <p class="pied__mention">Exemple de démonstration. Aucun avis client n’est affiché. Boutique, paiement, maintenance mensuelle, photos professionnelles et publicité payante ne sont pas inclus.</p>
-  </footer>
-
-  <a class="appel-fixe" href="tel:+33746196409">Appeler le 07 46 19 64 09</a>
-
-  <script src="./script.js"></script>
-</body>
-</html>
+    <div class="conteneur-principal">
+        <header>
+            <img src="images/logo/Booki.png" alt="Logo Booki" class="logo">
+            <nav>
+                <ul>
+                    <li><a href="#hebergements">Services</a></li>
+                    <li><a href="#activites">Zone</a></li>
+                    <li><a href="tel:+33746196409">07 46 19 64 09</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <section class="section-recherche">
+                <h1 class="titre-section">Trouvez le nettoyage adapté à vos locaux</h1>
+                <p>Bureaux, commerces ou parties communes</p>
+                <form class="formulaire-recherche" action="#devis">
+                    <div class="conteneur-icone-recherche">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <input type="text" placeholder="Nevers, France">
+                    <button type="submit">
+                        <span>Rechercher</span>
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                </form>
+            </section>
+            <div class="filtres">
+                <h2>Filtres</h2>
+                <div class="boutons-filtre">
+                    <button><i class="fa-solid fa-money-bill-wave"></i>Bureaux</button>
+                    <button><i class="fa-solid fa-person"></i>Commerces</button>
+                    <button><i class="fa-solid fa-heart"></i>Copropriété</button>
+                    <button><i class="fa-solid fa-fire"></i>Fin de chantier</button>
+                </div>
+            </div>
+            <div class="info">
+                <i class="fa-solid fa-info"></i>
+                <p>Les services de nettoyage sont disponibles dans cette ville et les communes autour</p>
+            </div>
+            <div class="hebergements-et-populaires">
+                <section class="hebergements" id="hebergements">
+                    <h2 class="titre-section">Services à Nevers</h2>
+                    <div class="cartes-hebergements">
+                        <article class="carte">
+                            <img src="images/hebergements/fred-kleber.jpg" alt="Nettoyage de bureaux">
+                            <div class="contenu-carte">
+                                <h3 class="titre-carte">Nettoyage de bureaux</h3>
+                                <p class="sous-titre-carte">Devis sur demande</p>
+                                <div class="note-carte">
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star etoile-neutre" aria-hidden="true"></i>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="carte">
+                            <img src="images/hebergements/febrian-zakaria.jpg" alt="Nettoyage de commerces">
+                            <div class="contenu-carte">
+                                <h3 class="titre-carte">Nettoyage de commerces</h3>
+                                <p class="sous-titre-carte">Devis sur demande</p>
+                                <div class="note-carte">
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star etoile-neutre" aria-hidden="true"></i>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="carte">
+                            <img src="images/hebergements/reisetopia.jpg" alt="Parties communes">
+                            <div class="contenu-carte">
+                                <h3 class="titre-carte">Parties communes</h3>
+                                <p class="sous-titre-carte">Devis sur demande</p>
+                                <div class="note-carte">
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star etoile-neutre" aria-hidden="true"></i>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="carte">
+                            <img src="images/hebergements/annie-spratt.jpg" alt="Nettoyage de vitres">
+                            <div class="contenu-carte">
+                                <h3 class="titre-carte">Nettoyage de vitres</h3>
+                                <p class="sous-titre-carte">Devis sur demande</p>
+                                <div class="note-carte">
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star etoile-neutre" aria-hidden="true"></i>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="carte">
+                            <img src="images/hebergements/marcus-loke.jpg" alt="Fin de chantier">
+                            <div class="contenu-carte">
+                                <h3 class="titre-carte">Fin de chantier</h3>
+                                <p class="sous-titre-carte">Devis sur demande</p>
+                                <div class="note-carte">
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star etoile-neutre" aria-hidden="true"></i>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="carte">
+                            <img src="images/hebergements/nicate-lee.jpg" alt="Entretien régulier">
+                            <div class="contenu-carte">
+                                <h3 class="titre-carte">Entretien régulier</h3>
+                                <p class="sous-titre-carte">Devis sur demande</p>
+                                <div class="note-carte">
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star etoile-neutre" aria-hidden="true"></i>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    <p class="afficher-plus">Afficher plus</p>
+                </section>
+                <section class="populaires">
+                    <div class="titre-populaires">
+                        <h2 class="titre-section">Les plus demandés</h2>
+                        <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
+                    </div>
+                    <div class="cartes-populaires">
+                        <article class="carte">
+                            <img src="images/hebergements/emile-guillemot.jpg" alt="Contrat bureaux">
+                            <div class="contenu-carte">
+                                <div class="texte-carte">
+                                    <h3 class="titre-carte">Contrat bureaux</h3>
+                                    <p class="sous-titre-carte">Sur rendez-vous</p>
+                                </div>
+                                <div class="note-carte">
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star etoile-neutre" aria-hidden="true"></i>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="carte">
+                            <img src="images/hebergements/aw-creative.jpg" alt="Remise en état">
+                            <div class="contenu-carte">
+                                <div class="texte-carte">
+                                    <h3 class="titre-carte">Remise en état</h3>
+                                    <p class="sous-titre-carte">Sur rendez-vous</p>
+                                </div>
+                                <div class="note-carte">
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star etoile-neutre" aria-hidden="true"></i>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="carte">
+                            <img src="images/hebergements/febrian-zakaria2.jpg" alt="Devis copropriété">
+                            <div class="contenu-carte">
+                                <div class="texte-carte">
+                                    <h3 class="titre-carte">Devis copropriété</h3>
+                                    <p class="sous-titre-carte">Sur rendez-vous</p>
+                                </div>
+                                <div class="note-carte">
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                                    <i class="fa-xs fa-solid fa-star etoile-neutre" aria-hidden="true"></i>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+            </div>
+            <section class="activites" id="activites">
+                <h2 class="titre-section">Zone d’intervention</h2>
+                <div class="cartes-activites">
+                    <article class="carte">
+                        <img src="images/activites/reno-laithienne.jpg" alt="Nevers">
+                        <div class="contenu-carte">
+                            <h3 class="titre-carte">Nevers</h3>
+                        </div>
+                    </article>
+                    <article class="carte">
+                        <img src="images/activites/paul-hermann.jpg" alt="Varennes-Vauzelles">
+                        <div class="contenu-carte">
+                            <h3 class="titre-carte">Varennes-Vauzelles</h3>
+                        </div>
+                    </article>
+                    <article class="carte">
+                        <img src="images/activites/kilyan-sockalingum.jpg" alt="Fourchambault">
+                        <div class="contenu-carte">
+                            <h3 class="titre-carte">Fourchambault</h3>
+                        </div>
+                    </article>
+                    <article class="carte">
+                        <img src="images/activites/florian-wehde.jpg" alt="Communes autour">
+                        <div class="contenu-carte">
+                            <h3 class="titre-carte">Communes autour</h3>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <section class="section-devis" id="devis">
+                <h2 class="titre-section">Demande de devis</h2>
+                <p>Appelez le <a href="tel:+33746196409">07 46 19 64 09</a> ou laissez votre demande.</p>
+                <form class="formulaire-devis" action="mailto:williams@evle-dev.fr" method="post" enctype="text/plain">
+                    <label for="nom">Nom</label>
+                    <input id="nom" name="nom" type="text" required>
+                    <label for="telephone">Téléphone</label>
+                    <input id="telephone" name="telephone" type="tel" required>
+                    <label for="message">Votre besoin</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                    <button type="submit">Envoyer la demande</button>
+                </form>
+            </section>
+        </main>
+        <footer>
+            <div class="conteneur-footer">
+                <div class="section-footer">
+                    <h3>À propos</h3>
+                    <ul>
+                        <li><a href="#hebergements">Services</a></li>
+                        <li><a href="#activites">Zone d’intervention</a></li>
+                       <li><a href="#devis">Demande de devis</a></li> 
+                    </ul> 
+                </div> 
+                <div class="section-footer"> 
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><a href="tel:+33746196409">07 46 19 64 09</a></li>
+                        <li><a href="#devis">Demander un devis</a></li>
+                    </ul>
+                </div>
+                <div class="section-footer">
+                    <h3>Assistance</h3>
+                    <ul>
+                        <li><a href="#devis">Centre d'aide</a></li>
+                        <li><a href="tel:+33746196409">Nous contacter</a></li>
+                    </ul>
+                </div>
+            </div>
+        </footer></div></body></html>
